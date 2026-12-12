@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grailseed Studio</title>
+  <meta name="description" content="An indie game and software studio building an open-world evolution simulator, one episode at a time, from the very first line of code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── Header ── -->
+<header class="site-header" id="top">
+  <nav class="nav-inner" aria-label="Main">
+    <a href="#top" class="nav-logo" aria-label="Grailseed Studio home">
+      <svg viewBox="0 -6 120 120" width="36" height="36" role="img" aria-label="Grailseed mark" fill="none">
+        <rect x="24" y="35" width="72" height="7" rx="3.5" fill="#1C1A18"/>
+        <path d="M29 41 H91 C91 66 78 78 60 78 C42 78 29 66 29 41 Z" fill="#1C1A18"/>
+        <rect x="55.5" y="76" width="9" height="17" fill="#1C1A18"/>
+        <ellipse cx="60" cy="85" rx="9.5" ry="3.6" fill="#1C1A18"/>
+        <path d="M37 104 C37 97 47 92.5 60 92.5 C73 92.5 83 97 83 104 Z" fill="#1C1A18"/>
+        <ellipse cx="60" cy="50" rx="7.5" ry="5.2" fill="#FBFAF8"/>
+        <path d="M60 46 C56.5 39 63.5 34 60 26" stroke="#E2552B" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M60 34 C50 33 42.5 25 44 9 C51 18 57.5 22 60 34 Z" fill="#E2552B"/>
+        <path d="M60 28 C70.5 26 77.5 16.5 75.5 1 C68.5 10.5 61 15 60 28 Z" fill="#F39B3A"/>
+      </svg>
+      <span class="nav-wordmark">GRAILSEED STUDIO</span>
+    </a>
+    <div class="nav-links">
+      <a href="#project">Project</a>
+      <a href="#devlog">Devlog</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#about">About</a>
+      <a href="#follow">Follow</a>
+      <a href="https://www.youtube.com/@grailseedstudio" target="_blank" rel="noopener" class="nav-cta">
+        <svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg>
+        Watch on YouTube
+      </a>
+    </div>
+    <button class="nav-mobile-btn" type="button" aria-label="Menu" aria-expanded="false" id="menu-btn">
+      <span></span><span></span>
+    </button>
+  </nav>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile menu">
+    <a href="#project">Project</a>
+    <a href="#devlog">Devlog</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#about">About</a>
+    <a href="#follow">Follow</a>
+    <a href="https://www.youtube.com/@grailseedstudio" target="_blank" rel="noopener" class="mobile-cta">Watch on YouTube</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ── Hero ── -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-text" data-reveal>
+        <p class="label">Indie game &amp; software studio</p>
+        <h1 id="hero-title" class="hero-title">Evolving worlds,<br>built in public.</h1>
+        <p class="hero-subtitle">I'm building an open world where terrain is procedurally generated and creatures breed, mutate and adapt — one episode at a time, from the very first line of code.</p>
+        <div class="hero-actions">
+          <a href="#devlog" class="btn-primary">Watch the devlog</a>
+          <a href="https://rfldn0.github.io/hourglazs/" target="_blank" rel="noopener" class="btn-outline">Follow the progress</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-cells"></div>
+        <svg class="hero-rings" viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="196" fill="none" stroke="#1C1A18" stroke-opacity="0.12" stroke-width="1"/>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#E2552B" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 6"/>
+        </svg>
+        <svg class="hero-logo" viewBox="0 -6 120 120" fill="none">
+          <rect x="24" y="35" width="72" height="7" rx="3.5" fill="#1C1A18"/>
+          <path d="M29 41 H91 C91 66 78 78 60 78 C42 78 29 66 29 41 Z" fill="#1C1A18"/>
+          <rect x="55.5" y="76" width="9" height="17" fill="#1C1A18"/>
+          <ellipse cx="60" cy="85" rx="9.5" ry="3.6" fill="#1C1A18"/>
+          <path d="M37 104 C37 97 47 92.5 60 92.5 C73 92.5 83 97 83 104 Z" fill="#1C1A18"/>
+          <ellipse cx="60" cy="50" rx="7.5" ry="5.2" fill="#FBFAF8"/>
+          <path d="M60 46 C56.5 39 63.5 34 60 26" stroke="#E2552B" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M60 34 C50 33 42.5 25 44 9 C51 18 57.5 22 60 34 Z" fill="#E2552B"/>
+          <path d="M60 28 C70.5 26 77.5 16.5 75.5 1 C68.5 10.5 61 15 60 28 Z" fill="#F39B3A"/>
+        </svg>
+      </div>
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 30 C 360 4, 720 4, 1080 22 S 1440 30, 1440 30" fill="none" stroke="#1C1A18" stroke-opacity="0.18" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    </svg>
+  </section>
+
+  <!-- ── The Practice ── -->
+  <section aria-labelledby="what-title">
+    <div class="section">
+      <div class="section-header" data-reveal>
+        <p class="label">The practice</p>
+        <h2 id="what-title" class="section-title">What I do</h2>
+      </div>
+      <div class="practice-grid">
+        <article class="practice-card" data-reveal>
+          <span class="practice-numeral">I</span>
+          <h3>Build</h3>
+          <p>Software and simulations in Python, later Godot and C#. Every release is open source.</p>
+        </article>
+        <article class="practice-card" data-reveal>
+          <span class="practice-numeral">II</span>
+          <h3>Document</h3>
+          <p>Each concept learned becomes a video episode, short clips and a written reflection.</p>
+        </article>
+        <article class="practice-card" data-reveal>
+          <span class="practice-numeral">III</span>
+          <h3>Release</h3>
+          <p>Playable builds published on itch.io as the world grows.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Project ── -->
+  <section id="project" aria-labelledby="project-title" class="ruled">
+    <div class="section">
+      <div class="project-header-grid">
+        <div data-reveal style="display:flex;flex-direction:column;gap:14px">
+          <p class="label">The project · goblet-earth</p>
+          <h2 id="project-title" class="section-title">The world I'm growing</h2>
+          <p style="font-size:15px;color:var(--muted)">Working title: <strong style="color:var(--ink);font-weight:500">Goblet of Fire</strong></p>
+        </div>
+        <p data-reveal style="font-size:17px;line-height:1.7;color:var(--muted);max-width:560px">An open-world ecosystem where every creature carries genes. Parents pass traits to their offspring, mutations appear, and natural selection shapes each species to fit its environment.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-item" data-reveal>
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="#E2552B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M2 28 L12 14 L18 21 L24 10 L34 28 Z"/><path d="M2 32 H34"/>
+          </svg>
+          <h3>Procedural terrain</h3>
+          <p>Worlds generated from a seed, never the same twice.</p>
+        </div>
+        <div class="feature-item" data-reveal>
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="#E2552B" stroke-width="1.5" stroke-linecap="round">
+            <path d="M10 3 C 26 12, 10 24, 26 33"/><path d="M26 3 C 10 12, 26 24, 10 33"/><path d="M13 9 H23 M13 27 H23"/>
+          </svg>
+          <h3>Breeding &amp; genetics</h3>
+          <p>Traits inherited and recombined.</p>
+        </div>
+        <div class="feature-item" data-reveal>
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="#E2552B" stroke-width="1.5" stroke-linecap="round">
+            <path d="M18 34 V18 M18 18 L8 6 M18 18 L28 8 M28 8 L32 3 M28 8 L24 2"/><circle cx="8" cy="5" r="2"/>
+          </svg>
+          <h3>Mutation &amp; adaptation</h3>
+          <p>Species change over generations.</p>
+        </div>
+        <div class="feature-item" data-reveal>
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="#E2552B" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="18" cy="18" r="15"/><circle cx="18" cy="9" r="2.5"/><circle cx="10" cy="23" r="2.5"/><circle cx="26" cy="23" r="2.5"/>
+            <path d="M16.5 11 L11.5 20.5 M19.5 11 L24.5 20.5 M12.5 23 H23.5"/>
+          </svg>
+          <h3>Living ecosystems</h3>
+          <p>Predators, prey and plants in balance.</p>
+        </div>
+      </div>
+      <div data-reveal style="width:100%;aspect-ratio:16/8;min-height:240px">
+        <div class="image-slot" style="height:100%">Gameplay screenshot coming soon</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Devlog ── -->
+  <section id="devlog" aria-labelledby="devlog-title" class="devlog-bg">
+    <div class="section">
+      <div class="devlog-header" data-reveal>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <p class="label">Season one · E0–E12</p>
+          <h2 id="devlog-title" class="section-title">Devlog</h2>
+        </div>
+        <p style="font-size:15px;line-height:1.6;color:var(--muted);max-width:420px">One concept per episode, from the first install to the first public release.</p>
+      </div>
+      <div class="devlog-grid" id="devlog-grid">
+        <p class="devlog-loading">Loading episodes…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Roadmap ── -->
+  <section id="roadmap" aria-labelledby="roadmap-title" class="ruled">
+    <div class="section">
+      <div class="section-header" data-reveal>
+        <p class="label">Where this is going</p>
+        <h2 id="roadmap-title" class="section-title">Roadmap</h2>
+      </div>
+      <ol class="roadmap-grid-desktop" id="roadmap-desktop" aria-label="Roadmap phases"></ol>
+      <ol class="roadmap-list-mobile"  id="roadmap-mobile"  aria-label="Roadmap phases"></ol>
+    </div>
+  </section>
+
+  <!-- ── Stats ── -->
+  <section aria-label="Built in public" class="stats-bar">
+    <div class="stats-inner">
+      <p class="stats-label">Built in public</p>
+      <dl class="stats-dl">
+        <div><dt id="stat-episodes">0</dt><dd>episodes published</dd></div>
+        <div><dt id="stat-tasks">0</dt><dd>tasks done</dd></div>
+        <div><dt id="stat-repos">0</dt><dd>open-source repos</dd></div>
+      </dl>
+      <a href="https://rfldn0.github.io/hourglazs/" target="_blank" rel="noopener" class="stats-link">See live progress →</a>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="section">
+      <div class="about-grid">
+        <div data-reveal>
+          <div class="image-slot about-photo">Founder photo coming soon</div>
+        </div>
+        <div class="about-text" data-reveal>
+          <p class="label">About</p>
+          <h2 id="about-title">About the studio</h2>
+          <p>Grailseed Studio is a one-person studio founded by Victor, a Computer Information Systems graduate. The goal is simple: learn deeply, build honestly, and show every step — from the first variable to a living, evolving world.</p>
+          <div class="tools-section">
+            <p class="tools-label">Tools</p>
+            <ul class="tools-list">
+              <li class="tool-pill">Python</li>
+              <li class="tool-pill">Pygame</li>
+              <li class="tool-pill">Git</li>
+              <li class="tool-pill">GitHub</li>
+              <li class="tool-pill">SQLite</li>
+              <li class="tool-pill">FastAPI</li>
+              <li class="tool-pill">Godot</li>
+              <li class="tool-pill">C#</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Follow ── -->
+  <section id="follow" aria-labelledby="follow-title" class="ruled">
+    <div class="section">
+      <div class="section-header" data-reveal>
+        <p class="label">Follow</p>
+        <h2 id="follow-title" class="section-title">Follow the journey</h2>
+      </div>
+      <ul class="follow-list" data-reveal>
+        <li>
+          <a href="https://www.youtube.com/@grailseedstudio" target="_blank" rel="noopener">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="24" height="16" rx="5"/><path d="M12 10.5 L17.5 14 L12 17.5 Z" fill="currentColor"/></svg>
+            YouTube
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/grailseedstudio" target="_blank" rel="noopener">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="22" height="22" rx="6"/><circle cx="14" cy="14" r="5"/><circle cx="20.5" cy="7.5" r="1" fill="currentColor"/></svg>
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/grailseedstudio" target="_blank" rel="noopener">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="22" height="22" rx="3"/><path d="M9 12 V20 M9 8.5 V8.6 M13.5 20 V12 M13.5 15 C13.5 12 19 11 19 15 V20"/></svg>
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/rfldn0" target="_blank" rel="noopener">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8 L4 14 L10 20 M18 8 L24 14 L18 20 M15.5 6 L12.5 22"/></svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://rfldn0.itch.io/" target="_blank" rel="noopener">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="8" width="24" height="13" rx="6.5"/><path d="M8 12 V17 M5.5 14.5 H10.5"/><circle cx="19" cy="13" r="1" fill="currentColor"/><circle cx="21" cy="16" r="1" fill="currentColor"/></svg>
+            itch.io
+          </a>
+        </li>
+        <li>
+          <a href="mailto:grailseedstudio@gmail.com">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" style="flex-shrink:0"><rect x="3" y="6" width="22" height="16" rx="2"/><path d="M3 8 L14 16 L25 8"/></svg>
+            grailseedstudio@gmail.com
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 -6 120 120" width="32" height="32" aria-hidden="true" fill="none">
+        <rect x="24" y="35" width="72" height="7" rx="3.5" fill="#1C1A18"/>
+        <path d="M29 41 H91 C91 66 78 78 60 78 C42 78 29 66 29 41 Z" fill="#1C1A18"/>
+        <rect x="55.5" y="76" width="9" height="17" fill="#1C1A18"/>
+        <ellipse cx="60" cy="85" rx="9.5" ry="3.6" fill="#1C1A18"/>
+        <path d="M37 104 C37 97 47 92.5 60 92.5 C73 92.5 83 97 83 104 Z" fill="#1C1A18"/>
+        <ellipse cx="60" cy="50" rx="7.5" ry="5.2" fill="#F4F1EC"/>
+        <path d="M60 46 C56.5 39 63.5 34 60 26" stroke="#E2552B" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M60 34 C50 33 42.5 25 44 9 C51 18 57.5 22 60 34 Z" fill="#E2552B"/>
+        <path d="M60 28 C70.5 26 77.5 16.5 75.5 1 C68.5 10.5 61 15 60 28 Z" fill="#F39B3A"/>
+      </svg>
+      <div class="footer-copy">
+        <p>© 2026 Grailseed Studio</p>
+        <p>A sole proprietorship of Victor · Built in public</p>
+      </div>
+    </div>
+    <p class="footer-motto">Evolving worlds, built in public.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
