@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 120 120">
-  <rect x="24" y="35" width="72" height="7" rx="3.5" fill="#1C1A18"/>
-  <path d="M29 41 H91 C91 66 78 78 60 78 C42 78 29 66 29 41 Z" fill="#1C1A18"/>
-  <rect x="55.5" y="76" width="9" height="17" fill="#1C1A18"/>
-  <ellipse cx="60" cy="85" rx="9.5" ry="3.6" fill="#1C1A18"/>
-  <path d="M37 104 C37 97 47 92.5 60 92.5 C73 92.5 83 97 83 104 Z" fill="#1C1A18"/>
-  <ellipse cx="60" cy="50" rx="7.5" ry="5.2" fill="#FBFAF8"/>
-  <path d="M60 46 C56.5 39 63.5 34 60 26" fill="none" stroke="#E2552B" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M60 34 C50 33 42.5 25 44 9 C51 18 57.5 22 60 34 Z" fill="#E2552B"/>
-  <path d="M60 28 C70.5 26 77.5 16.5 75.5 1 C68.5 10.5 61 15 60 28 Z" fill="#F39B3A"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64" shape-rendering="crispEdges"><style>svg{color:#12304A}@media(prefers-color-scheme:dark){svg{color:#EAF2F6}}</style><path fill="currentColor" d="M2 6h12v1h-12zM2 7h12v1h-12zM3 8h4v1h-4zM9 8h4v1h-4zM3 9h4v1h-4zM9 9h4v1h-4zM4 10h8v1h-8zM5 11h6v1h-6zM7 12h2v1h-2zM6 13h4v1h-4zM7 14h2v1h-2zM4 15h8v1h-8z"/><path fill="#E2552B" d="M5 0h1v1h-1zM5 1h2v1h-2zM5 2h3v1h-3zM6 3h2v1h-2zM6 4h3v1h-3zM7 5h2v1h-2zM7 8h2v1h-2zM7 9h2v1h-2z"/><path fill="#F39B3A" d="M12 0h1v1h-1zM11 1h2v1h-2zM10 2h3v1h-3zM9 3h3v1h-3zM9 4h2v1h-2z"/></svg>

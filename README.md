@@ -11,33 +11,31 @@ Live at: `https://<your-username>.github.io/grailseed-studio/`
 Pure static HTML/CSS/JS. No framework, no build step, no server.
 
 ```
-grailseed-studio/
-├── index.html   # Structure
-├── style.css    # Styles & design tokens
-└── app.js       # Menu, scroll-reveal, hourglazs data fetch
+├── index.html   # Structure and copy
+├── style.css    # Styles, design tokens, dark mode
+├── world.js     # Hero simulation: terrain, genes, selection, pixel renderer
+├── app.js       # Simulation controls, hourglazs status fetch
+├── favicon.svg
+└── fonts/       # Self-hosted, SIL Open Font License
 ```
+
+Preview locally with `python3 -m http.server`.
 
 ---
 
 ## Hourglazs integration
 
-The devlog, roadmap, and stats sections are **live-driven** by [hourglazs](https://github.com/rfldn0/hourglazs).
+On page load, `app.js` reads task statuses from
+`rfldn0/hourglazs/data/projects/goblet-of-fire-track-a.json` and updates the devlog.
+Rows are matched by `data-task` in `index.html`.
 
-On every page load, `app.js` fetches:
-
-```
-https://raw.githubusercontent.com/rfldn0/hourglazs/main/data/projects/goblet-of-fire-track-a.json
-```
-
-Task statuses map to episode cards automatically:
-
-| hourglazs status | Episode pill |
+| hourglazs status | Devlog status |
 |---|---|
 | `doing` | In progress |
 | `done` | Done |
-| `backlog` / `todo` | Upcoming |
+| anything else | Upcoming |
 
-**To update the site:** push a status change in hourglazs. The page reflects it on the next visit — no redeploy needed.
+If the request fails or JavaScript is off, the statuses written in `index.html` are shown.
 
 ---
 
@@ -54,9 +52,9 @@ Task statuses map to episode cards automatically:
 
 | What | Where |
 |---|---|
-| Social links (YouTube, Instagram, etc.) | `index.html` → Follow section |
-| About text & founder name | `index.html` → About section |
+| Copy, links, episode titles | `index.html` |
+| Link a published episode | wrap its `<h3>` title in an `<a>` in `index.html` |
 | Color tokens | `style.css` → `:root` |
-| Episode titles & concepts | `app.js` → `EPISODES` array |
-| Roadmap phases & dates | `app.js` → `PHASES` array |
-| hourglazs project slug | `app.js` → `HOURGLAZS_URL` |
+| Simulation rules | `world.js` → `World.step()` |
+| Opening world | `app.js` → `build(3644)` |
+| hourglazs project | `app.js` → `HOURGLAZS_URL` |
