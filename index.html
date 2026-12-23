@@ -111,18 +111,33 @@
     <div class="split">
       <h2 id="devlog-title">Devlog</h2>
       <div class="prose">
-        <p class="lead">One concept per episode, from the first install to the first public release.</p>
-        <p><span id="devlog-count">1 of 13 episodes done.</span> <a href="https://rfldn0.github.io/hourglazs/">See live progress</a></p>
+        <p class="lead">Episodes documenting the build, one milestone at a time.</p>
+        <p><span id="devlog-count">1 of 2 episodes done.</span> <a href="https://rfldn0.github.io/hourglazs/">See live progress</a></p>
       </div>
     </div>
     <!-- Statuses below are the no-JavaScript fallback; app.js refreshes them from hourglazs.
-         When an episode is published, link its title: <h3><a href="https://youtu.be/…">Title</a></h3> -->
+
+         ── Linking an episode title once a video is published ──────────────────
+         Wrap the <h3> text in an <a> tag:
+           <h3><a href="https://youtu.be/VIDEO_ID">Episode title</a></h3>
+
+         ── Adding a video embed block ───────────────────────────────────────────
+         Use the .video-block class (defined in style.css) anywhere in the page:
+           <div class="video-block">
+             <iframe
+               src="https://www.youtube.com/embed/VIDEO_ID"
+               title="Episode title"
+               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+               allowfullscreen>
+             </iframe>
+           </div>
+    -->
     <ol class="episodes" role="list">
         <li class="episode" data-task="GF-1" data-status="done">
           <span class="episode-code">E0</span>
           <div>
             <h3>Setup: day 1, I know nothing</h3>
-            <p>Python, VS Code, Git</p>
+            <p>Godot, VS Code, Git</p>
           </div>
           <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Done</span></p>
         </li>
@@ -130,97 +145,9 @@
           <span class="episode-code">E1</span>
           <div>
             <h3>Procedural terrain in Godot</h3>
-            <p>Variables, random noise, first C#</p>
+            <p>FastNoiseLite, biomes, terrain generation</p>
           </div>
           <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">In progress</span></p>
-        </li>
-        <li class="episode" data-task="GF-3" data-status="upcoming">
-          <span class="episode-code">E2</span>
-          <div>
-            <h3>Creature cards</h3>
-            <p>Functions, lists, dictionaries</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-4" data-status="upcoming">
-          <span class="episode-code">E3</span>
-          <div>
-            <h3>The Creature class</h3>
-            <p>Object-oriented programming</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-5" data-status="upcoming">
-          <span class="episode-code">E4</span>
-          <div>
-            <h3>Breeding machine</h3>
-            <p>Inheritance of traits, mutation</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-6" data-status="upcoming">
-          <span class="episode-code">E5</span>
-          <div>
-            <h3>Natural selection</h3>
-            <p>Fitness, genetic algorithms</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-7" data-status="upcoming">
-          <span class="episode-code">E6</span>
-          <div>
-            <h3>ASCII world map</h3>
-            <p>2D grids, cellular automata</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-8" data-status="upcoming">
-          <span class="episode-code">E7</span>
-          <div>
-            <h3>First Pygame window</h3>
-            <p>The game loop</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-9" data-status="upcoming">
-          <span class="episode-code">E8</span>
-          <div>
-            <h3>Noise-based terrain</h3>
-            <p>Perlin and simplex noise, biomes</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-10" data-status="upcoming">
-          <span class="episode-code">E9</span>
-          <div>
-            <h3>Infinite world with chunks</h3>
-            <p>Hash maps, streaming</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-11" data-status="upcoming">
-          <span class="episode-code">E10</span>
-          <div>
-            <h3>Creatures that find food</h3>
-            <p>Graphs, A* pathfinding</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode" data-task="GF-12" data-status="upcoming">
-          <span class="episode-code">E11</span>
-          <div>
-            <h3>Predator vs. prey ecosystem</h3>
-            <p>State machines</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
-        </li>
-        <li class="episode milestone" data-task="GF-13" data-status="upcoming">
-          <span class="episode-code">E12</span>
-          <div>
-            <h3>Goblet v0.1: evolution you can watch</h3>
-            <p>First public release, on itch.io</p>
-          </div>
-          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
         </li>
     </ol>
   </section>
@@ -232,10 +159,10 @@
         <p class="lead">Grailseed Studio is a one-person studio founded by Victor, a Computer Information Systems graduate.</p>
         <p>The goal is simple: learn deeply, build honestly, and show every step, from the first variable to a living, evolving world.</p>
         <dl class="practice">
-          <div><dt>Build</dt><dd>Software and simulations in Python, later Godot and C#. Every release is open source.</dd></div>
-          <div><dt>Document</dt><dd>Each concept learned becomes a video episode, short clips and a written reflection.</dd></div>
+          <div><dt>Build</dt><dd>Games and simulations in Godot and C#. Every release is open source.</dd></div>
+          <div><dt>Document</dt><dd>Each milestone becomes a video episode, short clips and a written reflection.</dd></div>
           <div><dt>Release</dt><dd>Playable builds published on itch.io as the world grows.</dd></div>
-          <div><dt>Tools</dt><dd>Python, Pygame, Git, GitHub, SQLite, FastAPI, Godot, C#.</dd></div>
+          <div><dt>Tools</dt><dd>Godot, C#, Git, GitHub.</dd></div>
         </dl>
       </div>
     </div>
