@@ -8,9 +8,11 @@
   <meta property="og:title" content="Grailseed Studio">
   <meta property="og:description" content="An indie game and software studio building an open-world evolution simulator, one episode at a time, from the very first line of code.">
   <meta property="og:type" content="website">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark light">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/pixelify-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="world.js" defer></script>
@@ -72,7 +74,7 @@
     <div class="split">
       <h2 id="project-title">Goblet of Fire</h2>
       <div class="prose">
-        <p class="lead">A story-driven open-world evolution simulation, built from scratch in C++ and OpenGL.</p>
+        <p class="lead">A story-driven open-world evolution simulation, built from scratch in Godot 4 using C#.</p>
         <p>Procedurally generated worlds are shaped by noise algorithms to produce natural biomes, terrain and environments. Creatures evolve, adapt and interact within these worlds, driven by emergent rules rather than scripted behaviour. The world has its own lore: a history, factions, and a story told through what the player finds rather than what they're told.</p>
       </div>
     </div>
@@ -101,7 +103,7 @@
     <div class="split" id="roadmap">
       <h3 class="phase">Now in the prototype phase</h3>
       <div class="prose">
-        <p>Learning C++ and OpenGL from first principles: compiler toolchains, memory, rendering, and procedural generation, while developing the foundational lore of the world.</p>
+        <p>Learning Godot 4 and C# from first principles: nodes, scenes, scripting, and procedural generation using FastNoiseLite, while developing the foundational lore of the world.</p>
         <p>There is no hard release schedule. Development is milestone-driven, and a YouTube video will mark each significant breakthrough.</p>
       </div>
     </div>
@@ -112,7 +114,8 @@
       <h2 id="devlog-title">Devlog</h2>
       <div class="prose">
         <p class="lead">Episodes documenting the build, one milestone at a time.</p>
-        <p><span id="devlog-count">0 of 2 episodes done.</span> <a href="https://rfldn0.github.io/hourglazs/">See live progress</a></p>
+        <p><span id="devlog-count">1 of 3 done.</span> <a href="https://rfldn0.github.io/hourglazs/">See live progress</a></p>
+        <div class="devlog-bar" aria-hidden="true"><div class="devlog-fill" id="devlog-progress" data-width="33%"></div></div>
       </div>
     </div>
     <!-- Statuses below are the no-JavaScript fallback; app.js refreshes them from hourglazs.
@@ -133,19 +136,27 @@
            </div>
     -->
     <ol class="episodes" role="list">
-        <li class="episode" data-task="GF-1" data-status="doing">
+        <li class="episode" data-task="GF-1" data-status="done">
           <span class="episode-code">E0</span>
           <div>
-            <h3>Setup: day 1, I know nothing</h3>
-            <p>C++, Git, GitHub</p>
+            <h3>Setup: environment, first repo, hello world</h3>
+            <p>Python 3, VS Code, Git, GitHub</p>
+          </div>
+          <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Done</span></p>
+        </li>
+        <li class="episode" data-task="GF-2" data-status="doing">
+          <span class="episode-code">Ph.1</span>
+          <div>
+            <h3>Prototype: research, lore, and first world</h3>
+            <p>Godot 4, C#, FastNoiseLite, procedural generation</p>
           </div>
           <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">In progress</span></p>
         </li>
-        <li class="episode" data-task="GF-2" data-status="upcoming">
-          <span class="episode-code">E1</span>
+        <li class="episode" data-task="GF-39" data-status="upcoming">
+          <span class="episode-code">M1</span>
           <div>
-            <h3>C++ setup: compiler, CMake, VS Code, first compiled program</h3>
-            <p>C++, CMake, VS Code</p>
+            <h3>Milestone: first YouTube drop — prototype showcase</h3>
+            <p>Terrain generation, lore reveal, what comes next</p>
           </div>
           <p class="status"><span class="visually-hidden">Status: </span><span class="status-text">Upcoming</span></p>
         </li>
@@ -159,10 +170,10 @@
         <p class="lead">Grailseed Studio is a one-person studio founded by Victor, a Computer Information Systems graduate.</p>
         <p>The goal is simple: learn deeply, build honestly, and show every step, from the first variable to a living, evolving world.</p>
         <dl class="practice">
-          <div><dt>Build</dt><dd>Games and simulations in C++ and OpenGL. Every release is open source.</dd></div>
+          <div><dt>Build</dt><dd>Games and simulations in Godot 4 and C#. Every release is open source.</dd></div>
           <div><dt>Document</dt><dd>Each milestone becomes a video episode, short clips and a written reflection.</dd></div>
           <div><dt>Release</dt><dd>Playable builds published on itch.io as the world grows.</dd></div>
-          <div><dt>Tools</dt><dd>C++, OpenGL, Git, GitHub.</dd></div>
+          <div><dt>Tools</dt><dd>Godot 4, C#, Git, GitHub.</dd></div>
         </dl>
       </div>
     </div>

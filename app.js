@@ -22,7 +22,15 @@ async function refreshDevlog() {
       row.querySelector('.status-text').textContent = STATUS_LABEL[status];
     });
     const done = rows.filter(r => r.dataset.status === 'done').length;
-    document.getElementById('devlog-count').textContent = `${done} of ${rows.length} episodes done.`;
+    document.getElementById('devlog-count').textContent = `${done} of ${rows.length} done.`;
+    const fill = document.getElementById('devlog-progress');
+    if (fill) {
+      const pct = `${Math.round(done / rows.length * 100)}%`;
+      fill.dataset.width = pct;
+      // If bar is already visible, animate immediately; otherwise the scroll observer handles it
+      const bar = fill.parentElement;
+      if (bar && bar.getBoundingClientRect().top < window.innerHeight) fill.style.width = pct;
+    }
   } catch (err) {
     console.warn('Live status unavailable, keeping the statuses in the page:', err);
   }
@@ -124,3 +132,42 @@ function startWorld() {
 
 startWorld();
 refreshDevlog();
+
+// ── Scroll entrance animations ────────────────────────────────────────────
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const groups = [
+    document.querySelectorAll('.features li'),
+    document.querySelectorAll('.episode'),
+    document.querySelectorAll('.practice div'),
+    document.querySelectorAll('.links li'),
+  ];
+
+  // Apply stagger delay within each group
+  groups.forEach(nodes => {
+    nodes.forEach((el, i) => { el.style.transitionDelay = `${i * 0.04}s`; });
+  });
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in-view');
+      obs.unobserve(entry.target);
+    });
+  }, { threshold: 0.08 });
+
+  groups.forEach(nodes => nodes.forEach(el => obs.observe(el)));
+
+  // Trigger progress bar fill on scroll into view
+  const bar = document.querySelector('.devlog-bar');
+  if (bar) {
+    const barObs = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      const fill = document.getElementById('devlog-progress');
+      if (fill && fill.dataset.width) fill.style.width = fill.dataset.width;
+      barObs.disconnect();
+    }, { threshold: 0.5 });
+    barObs.observe(bar);
+  }
+})();
